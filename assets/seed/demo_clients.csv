@@ -1,0 +1,25 @@
+full_name,birth_date,gender,marital_status,dependents_count,education_level,employment_status,employment_years,region,phone,monthly_income,monthly_expenses,existing_debt,savings,assets_value,has_property,has_car,previous_loans_count,defaults_count,late_payments_count,max_delay_days,current_credit_score,total_credit_used,oldest_account_years,loan_amount,term_months,purpose,interest_rate
+Abdullayev Jasur,1985-03-15,male,married,2,bachelor,more_7_years,12,tashkent_city,+998901234567,8500000,4200000,2000000,15000000,120000000,1,1,3,0,0,0,760,15000000,8,20000000,24,car,18
+Karimova Malika,1990-07-22,female,married,1,master,more_7_years,9,samarkand,+998712345678,9200000,3800000,0,20000000,90000000,1,0,2,0,0,0,780,5000000,7,15000000,18,education,16
+Yusupov Bobur,1988-01-10,male,married,2,master,more_7_years,11,tashkent_city,+998901112233,12000000,5000000,3000000,40000000,250000000,1,1,4,0,1,5,770,30000000,12,40000000,36,business,19
+Saidova Nilufar,1992-05-18,female,single,0,bachelor,4_to_7_years,6,bukhara,+998935556677,7000000,3000000,0,12000000,60000000,1,0,1,0,0,0,740,2000000,5,12000000,12,furniture,17
+Tursunov Aziz,1983-11-30,male,married,3,phd,more_7_years,15,tashkent_city,+998901239988,15000000,7000000,5000000,60000000,400000000,1,1,5,0,0,0,790,40000000,14,50000000,48,business,18
+Rashidova Dilnoza,1995-02-14,female,married,1,bachelor,4_to_7_years,5,fergana,+998937778899,6500000,2800000,1000000,8000000,70000000,1,0,2,0,0,0,725,5000000,4,10000000,12,repairs,20
+Ergashev Sardor,1987-09-05,male,married,2,master,more_7_years,10,namangan,+998901445566,8800000,4000000,2000000,18000000,110000000,1,1,3,0,1,3,755,12000000,9,18000000,24,car,18
+Rahimov Otabek,1989-09-16,male,married,1,bachelor,4_to_7_years,7,tashkent_city,+998901221133,7500000,3500000,2500000,14000000,95000000,1,1,3,0,0,0,745,9000000,8,16000000,24,car,18
+Jalilova Kamola,1992-03-11,female,married,2,master,4_to_7_years,5,samarkand,+998935442211,8000000,3900000,1500000,16000000,80000000,1,0,2,0,1,4,750,6000000,6,14000000,18,education,17
+Mirzayeva Nigora,1990-04-19,female,single,0,bachelor,4_to_7_years,5,fergana,+998937998822,6200000,2900000,1000000,9000000,55000000,0,1,2,0,0,0,730,4000000,4,11000000,18,repairs,19
+Qodirov Jamshid,1991-06-12,male,married,2,bachelor,1_to_4_years,3,andijan,+998939991122,5000000,3500000,6000000,3000000,40000000,1,0,3,0,2,15,650,15000000,5,18000000,36,car,22
+Norova Gulnora,1989-03-25,female,divorced,2,vocational,1_to_4_years,3,jizzakh,+998901778800,4500000,3200000,4000000,2000000,30000000,0,1,2,0,3,20,640,10000000,4,12000000,24,domestic_appliances,23
+Xolmatov Ulugbek,1986-08-19,male,married,3,secondary,4_to_7_years,7,kashkadarya,+998935551144,5500000,4000000,8000000,1500000,50000000,1,0,4,1,2,25,620,20000000,6,15000000,36,repairs,24
+Azizova Sevara,1993-12-01,female,single,0,bachelor,1_to_4_years,2,tashkent_region,+998901662233,4800000,3000000,3500000,2500000,0,0,0,1,0,1,10,660,6000000,2,10000000,18,education,22
+Mahmudov Farrux,1984-04-08,male,married,4,vocational,4_to_7_years,6,surkhandarya,+998937110099,6000000,4500000,9000000,3000000,55000000,1,1,5,1,3,30,615,25000000,7,20000000,36,business,24
+Ismoilova Madina,1990-10-17,female,married,1,bachelor,1_to_4_years,3,navoi,+998901334455,5200000,3400000,5000000,4000000,45000000,1,0,2,0,2,18,655,11000000,4,13000000,24,furniture,22
+Komilov Dilshod,1988-07-29,male,single,1,secondary,1_to_4_years,2,khorezm,+998935889911,4600000,3300000,4500000,1800000,25000000,0,1,3,0,2,22,635,12000000,3,11000000,24,car,23
+Sultonov Bekzod,1987-12-07,male,married,3,vocational,1_to_4_years,3,bukhara,+998901775533,5300000,3800000,6500000,2200000,42000000,1,0,4,1,3,28,625,16000000,5,17000000,36,furniture,23
+Boltayev Rustam,1994-01-23,male,single,0,secondary,less_1_year,0,karakalpakstan,+998901556644,3200000,2900000,12000000,500000,10000000,0,0,4,2,5,60,540,30000000,5,25000000,48,business,28
+Sobirova Zarina,1996-05-09,female,married,2,secondary,less_1_year,0,surkhandarya,+998937224466,2800000,2600000,8000000,200000,5000000,0,0,3,2,4,45,520,18000000,3,20000000,36,repairs,29
+Toirov Akmal,1982-11-14,male,divorced,3,secondary,unemployed,0,jizzakh,+998901998877,2500000,2700000,15000000,0,8000000,0,0,6,3,8,90,490,40000000,8,30000000,48,other,30
+Yodgorova Feruza,1991-08-03,female,married,3,vocational,less_1_year,0,kashkadarya,+998935334477,3000000,2800000,10000000,300000,12000000,0,1,5,2,6,75,510,28000000,4,22000000,36,domestic_appliances,28
+Nazarov Sherzod,1985-02-28,male,married,4,secondary,1_to_4_years,2,andijan,+998901447788,3500000,3300000,14000000,400000,15000000,1,0,7,3,9,120,480,45000000,6,35000000,60,business,30
+Umarova Shahnoza,1993-06-21,female,divorced,2,secondary,unemployed,0,namangan,+998937667788,2200000,2400000,9000000,0,3000000,0,0,4,2,5,55,500,22000000,3,18000000,36,vacation,29
